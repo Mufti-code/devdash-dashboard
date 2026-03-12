@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+<title>DevDash</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>DevDash</h1>
+
+<button id="darkToggle">🌙</button>
+
+</header>
+
+
+<div class="dashboard">
+
+
+<div class="widget">
+
+<h2>Clock</h2>
+
+<div id="clock"></div>
+
+</div>
+
+
+<div class="widget">
+
+<h2>Weather</h2>
+
+<div id="weather"></div>
+
+<canvas id="weatherChart"></canvas>
+
+</div>
+
+
+<div class="widget">
+
+<h2>GitHub Profile</h2>
+
+<div id="githubStats"></div>
+
+</div>
+
+
+<div class="widget">
+
+<h2>Notes</h2>
+
+<textarea id="notes" placeholder="Write notes..."></textarea>
+
+</div>
+
+
+<div class="widget">
+
+<h2>Tasks</h2>
+
+<input id="taskInput" placeholder="New task">
+
+<button onclick="addTask()">Add</button>
+
+<ul id="taskList"></ul>
+
+</div>
+
+
+</div>
+
+
+<script src="widgets/clock.js"></script>
+<script src="widgets/weather.js"></script>
+<script src="widgets/github.js"></script>
+<script src="widgets/notes.js"></script>
+<script src="widgets/tasks.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
